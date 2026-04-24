@@ -1,0 +1,10 @@
+# Mentor AI Backend
+
+## Deploy Addımları
+1. Repo‑nu Vercel‑ə bağla.
+2. Root Directory olaraq `backend` seç.
+3. Environment Variables əlavə et:
+   - `OPENAI_KEY` → OpenAI API key
+   - `GEMINI_KEY` → Google Gemini API key
+   - `GROK_KEY` → Grok API key
+4. Deploy et → Vercel sənə `https://mentor-ai.vercel.app` kimi URL verəcək.
